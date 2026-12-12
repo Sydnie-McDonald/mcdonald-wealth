@@ -58,7 +58,7 @@ export default function ContactSection() {
       "",
       form.message,
     ].join("\n");
-    window.location.href = `mailto:connect@mcdonaldwealth.org?subject=${encodeURIComponent(
+    window.location.href = `mailto:info@mcdonaldwealth.org?subject=${encodeURIComponent(
       "Website message: " + form.service
     )}&body=${encodeURIComponent(body)}`;
     setSubmitting(false);
@@ -177,7 +177,7 @@ export default function ContactSection() {
                   className="text-sm"
                   style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  connect@mcdonaldwealth.org
+                  info@mcdonaldwealth.org
                 </span>
               </div>
               <div className="flex items-center gap-3">
