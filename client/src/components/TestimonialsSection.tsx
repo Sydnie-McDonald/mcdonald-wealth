@@ -7,28 +7,28 @@
 
 const testimonials = [
   {
-    img: "/proof/score-plus-246.jpg",
+    img: import.meta.env.BASE_URL + "proof/score-plus-246.jpg",
     alt: "Equifax score report showing 501 rising to 747",
     title: "501 to 747 on Equifax",
     quote: "A +246 point change, with 20 items deleted from this file.",
     role: "Credit Restoration",
   },
   {
-    img: "/proof/scores-784-801-716.jpg",
+    img: import.meta.env.BASE_URL + "proof/scores-784-801-716.jpg",
     alt: "Three-bureau scores of 784, 801 and 716",
     title: "784 · 801 · 716",
     quote: "All three bureaus sitting in Very Good to Excellent after the work.",
     role: "Credit Restoration",
   },
   {
-    img: "/proof/business-line-100k.jpg",
+    img: import.meta.env.BASE_URL + "proof/business-line-100k.jpg",
     alt: "Business banking screen showing a $100,000 line of credit",
     title: "$100,000 business line of credit",
     quote: "A funding-ready file, the right lender, and a plan for the money before it moved.",
     role: "Business Funding",
   },
   {
-    img: "/proof/life-quote-268k.jpg",
+    img: import.meta.env.BASE_URL + "proof/life-quote-268k.jpg",
     alt: "Life insurance quote showing $268,000 of coverage on a 30-year plan",
     title: "$268,000 of coverage, 30 years",
     quote: "A real quote at $57.01. Coverage often costs less than people expect.",
