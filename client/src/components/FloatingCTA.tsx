@@ -7,7 +7,7 @@
 import { useState, useEffect } from "react";
 import { Shield } from "lucide-react";
 
-const LIFE_INSURANCE_URL = "https://myintegrity.com/?purl=Sydnie-McDonald";
+const LIFE_INSURANCE_URL = "https://audit.mcdonaldwealth.org";
 
 export default function FloatingCTA() {
   const [visible, setVisible] = useState(false);
@@ -40,7 +40,7 @@ export default function FloatingCTA() {
         className="text-sm font-bold tracking-wide"
         style={{ fontFamily: "'Nunito Sans', sans-serif" }}
       >
-        Free Insurance Quote
+        Free Credit Audit
       </span>
     </a>
   );

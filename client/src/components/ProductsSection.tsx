@@ -11,28 +11,28 @@ const PRODUCTS_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661
 
 const products = [
   {
-    icon: FileText,
-    title: "Dispute Letter Templates",
-    desc: "Professional credit dispute letter templates to challenge inaccurate items on your credit report. Ready to customize and send.",
-    tag: "Credit Repair",
+    icon: CheckSquare,
+    title: "Approval Kit",
+    desc: "A guided kit to get your file ready before you apply for a place, a car or a card.",
+    tag: "Get Approved",
   },
   {
     icon: BarChart2,
-    title: "Business Funding Tracker",
-    desc: "Track your business credit profile, funding applications, and lender relationships in one organized spreadsheet system.",
-    tag: "Business Credit",
+    title: "Funding-Ready Kit",
+    desc: "Get your business file lender-ready before you apply, so the first look is a good one.",
+    tag: "Funding",
   },
   {
-    icon: CheckSquare,
-    title: "Credit Building Checklist",
-    desc: "Step-by-step checklist to build your credit from scratch or repair damaged credit — with actionable tasks and timelines.",
-    tag: "Credit Building",
+    icon: FileText,
+    title: "DIY Credit Toolkit",
+    desc: "Software to process and manage your own disputes, plus a resource library to understand what's on your report.",
+    tag: "Credit",
   },
   {
     icon: Download,
-    title: "Wealth Planner Bundle",
-    desc: "Complete financial planning bundle including budget templates, savings trackers, net worth calculator, and goal-setting worksheets.",
-    tag: "Wealth Planning",
+    title: "Free 3-Bureau Credit Audit",
+    desc: "Not sure where to start? The free audit shows what's on your reports and what's worth disputing.",
+    tag: "Free",
   },
 ];
 
@@ -130,9 +130,8 @@ export default function ProductsSection() {
                 transition: "all 0.7s ease 0.3s",
               }}
             >
-              Not ready for a full program? Our digital products give you the tools 
-              to start building your financial foundation at your own pace — at an 
-              accessible price point.
+              Not ready for a full program? Our kits give you the tools to start 
+              building your financial foundation at your own pace.
             </p>
 
             {/* Product Cards */}
@@ -190,7 +189,7 @@ export default function ProductsSection() {
 
             {/* CTA */}
             <button
-              onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
+              onClick={() => window.open("https://stan.store/Sydbuildswealth", "_blank")}
               className="prod-item btn-shimmer mt-8 flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-sm tracking-wider uppercase shadow-lg transition-all duration-300"
               style={{
                 background: "oklch(0.28 0.12 305)",
@@ -201,7 +200,7 @@ export default function ProductsSection() {
                 transition: "all 0.7s ease 0.7s",
               }}
             >
-              Get Access to Products
+              Shop the Kits
               <ArrowRight size={16} />
             </button>
           </div>

@@ -7,16 +7,17 @@
 import { Shield, ExternalLink, Instagram, Facebook } from "lucide-react";
 
 const LOGO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/McDonaldConsultingLogo_f4d1c52e.png";
-const LIFE_INSURANCE_URL = "https://myintegrity.com/?purl=Sydnie-McDonald";
+const LIFE_INSURANCE_URL = "https://life.mcdonaldwealth.org";
 
 const navSections = [
   {
     title: "Services",
     links: [
-      { label: "Business Capital Readiness", href: "#services" },
-      { label: "Life Insurance Quote", href: LIFE_INSURANCE_URL, external: true },
+      { label: "Free Credit Audit", href: "https://audit.mcdonaldwealth.org", external: true },
+      { label: "Business & Personal Funding", href: "https://funding.mcdonaldwealth.org", external: true },
+      { label: "Life Insurance Rate Review", href: LIFE_INSURANCE_URL, external: true },
       { label: "Financial Education", href: "#education" },
-      { label: "Digital Products", href: "#products" },
+      { label: "DIY Kits", href: "https://stan.store/Sydbuildswealth", external: true },
     ],
   },
   {
@@ -24,7 +25,8 @@ const navSections = [
     links: [
       { label: "About Sydnie McDonald", href: "#about" },
       { label: "Our Mission", href: "#about" },
-      { label: "Client Stories", href: "#testimonials" },
+      { label: "The Receipts", href: "#testimonials" },
+      { label: "Book a Call", href: "https://calendar.app.google/1iptUSuEWMWnQQ9z7", external: true },
       { label: "Contact Us", href: "#contact" },
     ],
   },
@@ -54,7 +56,7 @@ export default function Footer() {
               className="text-sm font-semibold"
               style={{ color: "oklch(0.90 0.02 85)", fontFamily: "'Nunito Sans', sans-serif" }}
             >
-              Ready to protect your family? Get a free life insurance quote today.
+              Ready to protect your family? Start your free life insurance rate review.
             </p>
           </div>
           <a
@@ -113,7 +115,7 @@ export default function Footer() {
               {/* Social */}
               <div className="flex gap-3">
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/sydbuildswealth"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
@@ -122,7 +124,7 @@ export default function Footer() {
                   <Instagram size={16} style={{ color: "oklch(0.72 0.10 355)" }} />
                 </a>
                 <a
-                  href="https://www.facebook.com/profile.php?id=61582349155429"
+                  href="https://www.facebook.com/share/14vZQ2vY7oB/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
@@ -192,6 +194,25 @@ export default function Footer() {
             style={{ color: "oklch(0.45 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
           >
             Black Woman Owned · Minority Community Focused · Building Generational Wealth
+          </p>
+        </div>
+        <div className="container mx-auto max-w-7xl mt-5 space-y-2">
+          <p
+            className="text-xs font-bold tracking-wide"
+            style={{ color: "oklch(0.78 0.10 75)", fontFamily: "'Nunito Sans', sans-serif" }}
+          >
+            BEWARE OF IMPERSONATORS. I WILL NEVER TEXT YOU ASKING FOR MONEY.
+          </p>
+          <p
+            className="text-xs leading-relaxed"
+            style={{ color: "oklch(0.55 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
+          >
+            Sydnie McDonald is a licensed life & health insurance agent: AL #3001624242 · TN #3004189072 · NPN 20116434.
+            Insurance is offered only in states where licensed. Coverage and price depend on the insurer's underwriting.
+            Results vary. Credit repair services can't guarantee that any item will be removed, and you can dispute
+            inaccurate information with the credit bureaus yourself at no cost. Funding is not guaranteed and depends on
+            each lender's approval. McDonald Wealth Management is not a bank, a lender, a law firm or an investment
+            adviser. Content on this site is education, not legal, tax or investment advice.
           </p>
         </div>
       </div>

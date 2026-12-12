@@ -8,14 +8,14 @@ import { useState } from "react";
 import { Send, Shield, Phone, Mail, Instagram, Facebook, ExternalLink } from "lucide-react";
 import { toast } from "sonner";
 
-const LIFE_INSURANCE_URL = "https://myintegrity.com/?purl=Sydnie-McDonald";
+const LIFE_INSURANCE_URL = "https://life.mcdonaldwealth.org";
 
 const services = [
-  "Business Capital Readiness",
-  "Life Insurance Quote",
-  "Financial Education",
-  "Digital Products",
-  "1-on-1 Mentorship",
+  "Credit Restoration",
+  "Business & Personal Funding",
+  "Life Insurance Rate Review",
+  "DIY Kits",
+  "1:1 Financial Solutions Program",
   "Other",
 ];
 
@@ -35,6 +35,14 @@ export default function ContactSection() {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
+  const startLinks: Record<string, string> = {
+    "Credit Restoration": "https://audit.mcdonaldwealth.org",
+    "Business & Personal Funding": "https://funding.mcdonaldwealth.org",
+    "Life Insurance Rate Review": "https://life.mcdonaldwealth.org",
+    "DIY Kits": "https://stan.store/Sydbuildswealth",
+    "1:1 Financial Solutions Program": "https://calendar.app.google/1iptUSuEWMWnQQ9z7",
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!form.name || !form.email || !form.service) {
@@ -42,13 +50,25 @@ export default function ContactSection() {
       return;
     }
     setSubmitting(true);
-    // Simulate form submission
-    await new Promise((r) => setTimeout(r, 1500));
+    const body = [
+      `Name: ${form.name}`,
+      `Email: ${form.email}`,
+      `Phone: ${form.phone || "not given"}`,
+      `Interested in: ${form.service}`,
+      "",
+      form.message,
+    ].join("\n");
+    window.location.href = `mailto:connect@mcdonaldwealth.org?subject=${encodeURIComponent(
+      "Website message: " + form.service
+    )}&body=${encodeURIComponent(body)}`;
     setSubmitting(false);
-    toast.success("Thank you! We'll be in touch within 24 hours.", {
-      description: "A member of the McDonald Wealth Management team will reach out soon.",
+    const next = startLinks[form.service];
+    toast.success("Your email app is opening with your message.", {
+      description: next
+        ? "Want to start right now? Tap the button to go straight to the first step."
+        : "Press send there and Sydnie will reply.",
+      action: next ? { label: "Start now", onClick: () => window.open(next, "_blank") } : undefined,
     });
-    setForm({ name: "", email: "", phone: "", service: "", message: "" });
   };
 
   return (
@@ -125,13 +145,13 @@ export default function ContactSection() {
                   className="font-bold text-sm text-white mb-0.5"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
-                  Get Life Insurance Quote
+                  Life Insurance Rate Review
                 </p>
                 <p
                   className="text-xs text-white/80"
                   style={{ fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  Free quote · No obligation
+                  Free review · No obligation
                 </p>
               </div>
               <ExternalLink size={16} style={{ color: "rgba(255,255,255,0.7)" }} />
@@ -157,7 +177,7 @@ export default function ContactSection() {
                   className="text-sm"
                   style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  info@sydniemcdonald.com
+                  connect@mcdonaldwealth.org
                 </span>
               </div>
               <div className="flex items-center gap-3">
@@ -166,7 +186,7 @@ export default function ContactSection() {
                   className="text-sm"
                   style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  205-777-7142
+                  (626) 670-4137
                 </span>
               </div>
             </div>
@@ -187,7 +207,7 @@ export default function ContactSection() {
               </h3>
               <div className="flex gap-3">
                 <a
-                  href="https://instagram.com/wealthbymc"
+                  href="https://www.instagram.com/sydbuildswealth"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
@@ -196,7 +216,7 @@ export default function ContactSection() {
                   <Instagram size={18} style={{ color: "oklch(0.72 0.10 355)" }} />
                 </a>
                 <a
-                  href="https://facebook.com/Mcdonaldconsulting"
+                  href="https://www.facebook.com/share/14vZQ2vY7oB/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
@@ -209,7 +229,7 @@ export default function ContactSection() {
                 className="text-xs mt-3"
                 style={{ color: "oklch(0.60 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                @Wealthbymc
+                @sydbuildswealth · business page @wealthbymc
               </p>
             </div>
           </div>
@@ -419,7 +439,7 @@ export default function ContactSection() {
                 className="text-xs text-center"
                 style={{ color: "oklch(0.55 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                We respond within 24 hours. Your information is kept confidential.
+                This opens your email app so your message comes straight to Sydnie. BEWARE OF IMPERSONATORS. I WILL NEVER TEXT YOU ASKING FOR MONEY.
               </p>
             </form>
           </div>

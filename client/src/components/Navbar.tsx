@@ -15,7 +15,8 @@ const navLinks = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Life Insurance", href: "#insurance" },
-  { label: "Digital Products", href: "#products" },
+  { label: "DIY Kits", href: "#products" },
+  { label: "Results", href: "#testimonials" },
   { label: "Contact", href: "#contact" },
 ];
 

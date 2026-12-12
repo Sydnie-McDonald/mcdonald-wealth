@@ -8,22 +8,21 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, TrendingUp, Shield, BookOpen, Package } from "lucide-react";
 
-const LIFE_INSURANCE_URL = "https://myintegrity.com/?purl=Sydnie-McDonald";
 
 const services = [
   {
     icon: TrendingUp,
-    title: "Business Capital Readiness",
-    tagline: "Access $50K–$150K+ in Funding",
+    title: "Credit Restoration",
+    tagline: "Fix What's Wrong. Build What's Real.",
     description:
-      "We structure your personal and business credit profile to unlock access to significant capital. From credit repair to funding strategy, we guide you through every step of becoming capital-ready.",
+      "We read all three credit reports line by line, dispute what is inaccurate or can't be proven, and build a plan for what's real. Every round is mailed, tracked and reported back to you.",
     packages: [
-      { name: "Personal Credit Package" },
-      { name: "Business Owner Package" },
-      { name: "Premium Funding Package" },
+      { name: "Free 3-Bureau Credit Audit" },
+      { name: "Done For You Financial Reset" },
+      { name: "Monthly Progress Report" },
     ],
-    cta: "Get Capital Ready",
-    ctaAction: "contact",
+    cta: "Get My Free Credit Audit",
+    ctaAction: "audit",
     accent: "oklch(0.78 0.10 75)",
   },
   {
@@ -31,39 +30,40 @@ const services = [
     title: "Life Insurance",
     tagline: "Protect Your Legacy",
     description:
-      "Life insurance is the foundation of generational wealth. We connect you with the right coverage to protect your family's financial future. Get a personalized quote in minutes.",
+      "One company shows you one price. As an independent agent appointed with 8+ carriers, Sydnie compares your options and sizes coverage to your income and what you owe. The review is free.",
     packages: [],
-    cta: "Get Your Free Quote",
+    cta: "Start My Free Rate Review",
     ctaAction: "insurance",
     accent: "oklch(0.72 0.10 355)",
     featured: true,
   },
   {
     icon: BookOpen,
-    title: "Financial Education",
-    tagline: "Knowledge is Wealth",
+    title: "Business & Personal Funding",
+    tagline: "Get Funding-Ready",
     description:
-      "Our workshops, courses, and 1-on-1 mentorship programs equip you with the financial literacy and mindset tools needed to build, protect, and grow wealth for generations.",
+      "Lenders fund foundations. We set up your file, map the right lender order, and build the payoff plan before the money moves. Approval is never guaranteed, so we prepare for it.",
     packages: [
-      { name: "1-Year Mentorship Program" },
-      { name: "Group Workshops" },
+      { name: "Funding Snapshot (soft pull)" },
+      { name: "Fundability Setup" },
+      { name: "Lender Sequence + Applications" },
     ],
-    cta: "Start Learning",
-    ctaAction: "education",
+    cta: "See If I'm Funding-Ready",
+    ctaAction: "funding",
     accent: "oklch(0.78 0.10 75)",
   },
   {
     icon: Package,
-    title: "Digital Products",
-    tagline: "DIY Wealth Tools",
+    title: "Do It Yourself",
+    tagline: "DIY Kits & Tools",
     description:
-      "Self-guided financial tools including dispute letter templates, funding trackers, budget planners, and credit-building checklists — designed to empower you at your own pace.",
+      "Not ready for done-for-you? Start with a kit. The DIY Credit Toolkit gives you software to process and manage your own disputes, plus a resource library to understand your report.",
     packages: [
-      { name: "Dispute Templates" },
-      { name: "Funding Tracker" },
-      { name: "Wealth Planner Bundle" },
+      { name: "Approval Kit" },
+      { name: "Funding-Ready Kit" },
+      { name: "DIY Credit Toolkit" },
     ],
-    cta: "Shop Products",
+    cta: "Shop the Kits",
     ctaAction: "products",
     accent: "oklch(0.72 0.10 355)",
   },
@@ -93,12 +93,15 @@ export default function ServicesSection() {
   }, []);
 
   const handleCTA = (action: string) => {
-    if (action === "insurance") {
-      window.open(LIFE_INSURANCE_URL, "_blank");
-    } else if (action === "products") {
-      window.open("https://sydniemcdonald.gumroad.com/", "_blank");
-    } else if (action === "education") {
-      window.open("https://www.skool.com/mcdonald-wealth-family-6293/about", "_blank");
+    const links: Record<string, string> = {
+      audit: "https://audit.mcdonaldwealth.org",
+      insurance: "https://life.mcdonaldwealth.org",
+      funding: "https://funding.mcdonaldwealth.org",
+      products: "https://stan.store/Sydbuildswealth",
+      booking: "https://calendar.app.google/1iptUSuEWMWnQQ9z7",
+    };
+    if (links[action]) {
+      window.open(links[action], "_blank");
     } else {
       document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" });
     }
@@ -125,7 +128,7 @@ export default function ServicesSection() {
             className="text-lg max-w-2xl mx-auto"
             style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
           >
-            Everything you need to build, protect, and grow your wealth — all in one place.
+            Credit, funding and protection in one plan: the 1:1 Financial Solutions Program.
           </p>
         </div>
 
@@ -250,10 +253,10 @@ export default function ServicesSection() {
             className="text-sm mb-6"
             style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
           >
-            Book a free discovery call and we'll help you find the right path to your financial goals.
+            Pick a time that works and we'll map your next step together.
           </p>
           <button
-            onClick={() => handleCTA("contact")}
+            onClick={() => handleCTA("booking")}
             className="px-8 py-3 rounded-full font-semibold text-sm tracking-wider uppercase transition-all duration-300 hover:scale-105"
             style={{
               background: services[0].accent,
@@ -261,7 +264,7 @@ export default function ServicesSection() {
               fontFamily: "'Nunito Sans', sans-serif",
             }}
           >
-            Book Free Discovery Call
+            Book a Call
           </button>
         </div>
       </div>

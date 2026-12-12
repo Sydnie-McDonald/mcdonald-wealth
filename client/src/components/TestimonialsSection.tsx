@@ -4,35 +4,41 @@
  * Placeholder testimonials with real-feeling content
  */
 
-import { Quote } from "lucide-react";
 
 const testimonials = [
   {
-    quote:
-      "Working with McDonald Wealth Management completely changed how I think about money. In 8 months, my credit score went from 580 to 720 and I secured $75,000 in business funding. This is life-changing.",
-    name: "Marcus T.",
-    role: "Small Business Owner",
-    initials: "MT",
+    img: "/proof/score-plus-246.jpg",
+    alt: "Equifax score report showing 501 rising to 747",
+    title: "501 to 747 on Equifax",
+    quote: "A +246 point change, with 20 items deleted from this file.",
+    role: "Credit Restoration",
   },
   {
-    quote:
-      "Sydnie doesn't just give you information — she gives you a transformation. The financial mindset coaching alone was worth every penny. I finally feel in control of my financial future.",
-    name: "Jasmine R.",
-    role: "Entrepreneur & Mother of 3",
-    initials: "JR",
+    img: "/proof/scores-784-801-716.jpg",
+    alt: "Three-bureau scores of 784, 801 and 716",
+    title: "784 · 801 · 716",
+    quote: "All three bureaus sitting in Very Good to Excellent after the work.",
+    role: "Credit Restoration",
   },
   {
-    quote:
-      "I came in with damaged credit and no idea how to start a business. McDonald Wealth Management gave me a clear roadmap. Now I have an LLC, business credit, and I'm on my way to my first $50K in funding.",
-    name: "DeShawn M.",
-    role: "Aspiring Business Owner",
-    initials: "DM",
+    img: "/proof/business-line-100k.jpg",
+    alt: "Business banking screen showing a $100,000 line of credit",
+    title: "$100,000 business line of credit",
+    quote: "A funding-ready file, the right lender, and a plan for the money before it moved.",
+    role: "Business Funding",
+  },
+  {
+    img: "/proof/life-quote-268k.jpg",
+    alt: "Life insurance quote showing $268,000 of coverage on a 30-year plan",
+    title: "$268,000 of coverage, 30 years",
+    quote: "A real quote at $57.01. Coverage often costs less than people expect.",
+    role: "Life Insurance",
   },
 ];
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-24" style={{ background: "oklch(0.97 0.02 85)" }}>
+    <section id="testimonials" className="py-24" style={{ background: "oklch(0.97 0.02 85)" }}>
       <div className="container mx-auto px-4 lg:px-8 max-w-7xl">
         {/* Header */}
         <div className="text-center mb-16">
@@ -42,7 +48,7 @@ export default function TestimonialsSection() {
               className="text-xs tracking-[0.3em] uppercase font-semibold"
               style={{ color: "oklch(0.72 0.10 355)", fontFamily: "'Nunito Sans', sans-serif" }}
             >
-              Client Stories
+              The Receipts
             </span>
             <div className="h-px w-10" style={{ background: "oklch(0.72 0.10 355)" }} />
           </div>
@@ -53,42 +59,41 @@ export default function TestimonialsSection() {
               color: "oklch(0.20 0.08 305)",
             }}
           >
-            Transformations That Speak
+            Real Files. Real Numbers.
           </h2>
         </div>
 
         {/* Testimonials Grid */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {testimonials.map((t, i) => (
             <div
-              key={t.name}
-              className="relative p-8 rounded-2xl border hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+              key={t.title}
+              className="relative p-5 rounded-2xl border hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
               style={{
                 background: "white",
                 borderColor: "oklch(0.88 0.03 85)",
               }}
             >
-              {/* Quote icon */}
-              <div
-                className="w-10 h-10 rounded-full flex items-center justify-center mb-6"
-                style={{ background: "oklch(0.28 0.12 305 / 0.08)" }}
+              <img
+                src={t.img}
+                alt={t.alt}
+                loading="lazy"
+                className="w-full h-44 object-contain rounded-xl mb-5 border bg-white"
+                style={{ borderColor: "oklch(0.88 0.03 85)" }}
+              />
+              <p
+                className="font-bold text-base mb-2"
+                style={{ color: "oklch(0.20 0.08 305)", fontFamily: "'Playfair Display', serif" }}
               >
-                <Quote size={18} style={{ color: "oklch(0.28 0.12 305)" }} />
-              </div>
-
-              {/* Stars */}
-              <div className="flex gap-1 mb-4">
-                {[...Array(5)].map((_, si) => (
-                  <span key={si} style={{ color: "oklch(0.78 0.10 75)" }}>★</span>
-                ))}
-              </div>
+                {t.title}
+              </p>
 
               {/* Quote */}
               <p
-                className="text-sm leading-relaxed mb-6 italic"
-                style={{ color: "oklch(0.40 0.06 305)", fontFamily: "'Playfair Display', serif" }}
+                className="text-sm leading-relaxed mb-5"
+                style={{ color: "oklch(0.40 0.06 305)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                "{t.quote}"
+                {t.quote}
               </p>
 
               {/* Gold rule */}
@@ -97,33 +102,12 @@ export default function TestimonialsSection() {
                 style={{ background: "linear-gradient(90deg, oklch(0.78 0.10 75), transparent)" }}
               />
 
-              {/* Author */}
-              <div className="flex items-center gap-3">
-                <div
-                  className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0"
-                  style={{
-                    background: "oklch(0.28 0.12 305)",
-                    color: "oklch(0.97 0.02 85)",
-                    fontFamily: "'Playfair Display', serif",
-                  }}
-                >
-                  {t.initials}
-                </div>
-                <div>
-                  <p
-                    className="font-bold text-sm"
-                    style={{ color: "oklch(0.20 0.08 305)", fontFamily: "'Playfair Display', serif" }}
-                  >
-                    {t.name}
-                  </p>
-                  <p
-                    className="text-xs"
-                    style={{ color: "oklch(0.55 0.06 305)", fontFamily: "'Nunito Sans', sans-serif" }}
-                  >
-                    {t.role}
-                  </p>
-                </div>
-              </div>
+              <span
+                className="text-xs tracking-[0.2em] uppercase font-semibold"
+                style={{ color: "oklch(0.72 0.10 355)", fontFamily: "'Nunito Sans', sans-serif" }}
+              >
+                {t.role}
+              </span>
             </div>
           ))}
         </div>
@@ -133,7 +117,7 @@ export default function TestimonialsSection() {
           className="text-center text-xs mt-8"
           style={{ color: "oklch(0.65 0.04 305)", fontFamily: "'Nunito Sans', sans-serif" }}
         >
-          * Client stories are representative of typical results. Individual outcomes may vary.
+          Real screenshots with personal details removed. Every report is different. Results vary and are not guaranteed. Funding and insurance approvals depend on the lender's or insurer's underwriting.
         </p>
       </div>
     </section>

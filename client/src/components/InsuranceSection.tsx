@@ -6,7 +6,7 @@
 
 import { Shield, ArrowRight, Heart, DollarSign, Users } from "lucide-react";
 
-const LIFE_INSURANCE_URL = "https://myintegrity.com/?purl=Sydnie-McDonald";
+const LIFE_INSURANCE_URL = "https://life.mcdonaldwealth.org";
 
 const benefits = [
   {
@@ -82,7 +82,7 @@ export default function InsuranceSection() {
               style={{ color: "oklch(0.78 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
             >
               Life insurance isn't just about death — it's about life. It's the cornerstone 
-              of generational wealth, providing financial protection, cash value growth, 
+              of generational wealth, providing financial protection 
               and peace of mind for you and your family. We make it simple to find the 
               right coverage at the right price.
             </p>
@@ -99,14 +99,14 @@ export default function InsuranceSection() {
                 className="text-sm font-semibold mb-2"
                 style={{ color: "oklch(0.78 0.10 75)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                Get Your Free Quote in Minutes
+                Start Your Free Rate Review
               </p>
               <p
                 className="text-xs leading-relaxed mb-4"
                 style={{ color: "oklch(0.70 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                Visit our life insurance portal to compare plans, get personalized quotes, 
-                and apply online — all through our trusted partner platform.
+                Answer a few questions in about two minutes. Sydnie compares 8+ carriers and 
+                walks you through your options on a short call.
               </p>
               <a
                 href={LIFE_INSURANCE_URL}
@@ -121,7 +121,7 @@ export default function InsuranceSection() {
                 }}
               >
                 <Shield size={18} />
-                Get My Free Quote Now
+                Start My Rate Review
                 <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
@@ -131,7 +131,7 @@ export default function InsuranceSection() {
               style={{ color: "oklch(0.55 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
             >
               * You will be redirected to our licensed insurance partner portal. 
-              No obligation. Quotes are free and confidential.
+              No cost. No obligation. Sydnie McDonald, licensed life & health insurance agent: AL #3001624242 · TN #3004189072 · NPN 20116434. Coverage and price are set by the insurer's underwriting. Not all applicants qualify.
             </p>
           </div>
 

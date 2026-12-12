@@ -9,28 +9,28 @@ const MISSION_BG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCr
 
 const stats = [
   {
-    value: "$50K",
-    suffix: "–$150K+",
-    label: "Business Capital Access",
-    desc: "Average funding range for our clients",
-  },
-  {
-    value: "550",
-    suffix: "→ 720+",
-    label: "Credit Score Transformation",
-    desc: "Typical client credit journey",
-  },
-  {
     value: "3",
-    suffix: " Tiers",
-    label: "Client Service Levels",
-    desc: "From DIY to full mentorship",
+    suffix: " Bureaus",
+    label: "Every Credit Audit",
+    desc: "Equifax, Experian and TransUnion, line by line",
+  },
+  {
+    value: "8",
+    suffix: "+ Carriers",
+    label: "Life Insurance Options",
+    desc: "Independent agent, licensed in AL & TN",
   },
   {
     value: "100",
     suffix: "%",
-    label: "Community Focused",
-    desc: "Every service designed for minority communities",
+    label: "Mailed & Tracked",
+    desc: "Every dispute round goes out with tracking and a report back to you",
+  },
+  {
+    value: "1",
+    suffix: ":1",
+    label: "Financial Solutions Program",
+    desc: "Credit, funding and protection in one plan",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function StatsSection() {
               className="text-xs tracking-[0.3em] uppercase font-semibold"
               style={{ color: "oklch(0.78 0.10 75)", fontFamily: "'Nunito Sans', sans-serif" }}
             >
-              Our Impact
+              Our Standard
             </span>
             <div className="h-px w-10" style={{ background: "oklch(0.78 0.10 75)" }} />
           </div>
@@ -69,13 +69,13 @@ export default function StatsSection() {
               color: "oklch(0.97 0.02 85)",
             }}
           >
-            Real Results for Real Families
+            Real Work for Real Families
           </h2>
           <p
             className="max-w-xl mx-auto text-base"
             style={{ color: "oklch(0.80 0.04 85)", fontFamily: "'Nunito Sans', sans-serif" }}
           >
-            We measure success by the lives we transform and the legacies we help build.
+            No hacks and no promises we can't keep. Here is how we work.
           </p>
         </div>
 
@@ -145,13 +145,13 @@ export default function StatsSection() {
               color: "oklch(0.92 0.02 85)",
             }}
           >
-            "Minority households have 92% less wealth than white households. We exist to change that statistic — one client at a time."
+            "In 2025 the typical white household held more than nine times the wealth of the typical Black household. We exist to change that, one family at a time."
           </p>
           <p
             className="mt-4 text-sm tracking-wider uppercase"
             style={{ color: "oklch(0.72 0.10 355)", fontFamily: "'Nunito Sans', sans-serif" }}
           >
-            — Sydnie McDonald, Founder & CEO
+            — Sydnie McDonald, Founder · Source: Federal Reserve Survey of Consumer Finances, via Pew Research Center
           </p>
         </div>
       </div>

@@ -17,13 +17,13 @@ const offerings = [
   {
     icon: Users,
     title: "Community Workshops",
-    desc: "Live and virtual workshops covering credit building, budgeting, investing basics, and business funding. Designed for real people with real financial challenges.",
+    desc: "Live and virtual workshops covering credit building, budgeting, saving, and business funding. Designed for real people with real financial challenges.",
     badge: "Community",
   },
   {
     icon: Calendar,
-    title: "1-Year Mentorship Program",
-    desc: "Our flagship mentorship program guides you through a full year of credit repair, business credit building, and funding readiness with personalized support.",
+    title: "1:1 Financial Solutions Program",
+    desc: "Our flagship program: credit, funding and protection in one plan, with a monthly check-in and direct access to Sydnie.",
     badge: "Premium",
   },
   {
@@ -39,7 +39,7 @@ const topics = [
   "Business Credit Establishment",
   "Funding Readiness Strategy",
   "Budgeting & Cash Flow",
-  "Investment Fundamentals",
+  "Saving & Emergency Funds",
   "Generational Wealth Planning",
   "Financial Mindset & Habits",
   "Business Structure & Taxes",
@@ -114,7 +114,7 @@ export default function EducationSection() {
               journey or ready to scale your business to the next level.
             </p>
             <button
-              onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
+              onClick={() => window.open("https://calendar.app.google/1iptUSuEWMWnQQ9z7", "_blank")}
               className="edu-item btn-shimmer px-6 py-3 rounded-full font-semibold text-sm tracking-wider uppercase shadow-md transition-all duration-300"
               style={{
                 background: "oklch(0.28 0.12 305)",

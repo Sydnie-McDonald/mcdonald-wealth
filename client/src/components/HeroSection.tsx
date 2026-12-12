@@ -29,7 +29,7 @@ export default function HeroSection() {
   };
 
   const scrollToContact = () => {
-    document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" });
+    window.open("https://audit.mcdonaldwealth.org", "_blank");
   };
 
   return (
@@ -126,7 +126,7 @@ export default function HeroSection() {
                   fontFamily: "'Nunito Sans', sans-serif",
                 }}
               >
-                Start Your Journey
+                Get My Free Credit Audit
                 <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
               </button>
               <button
@@ -147,9 +147,9 @@ export default function HeroSection() {
             {/* Stats Row */}
             <div className="flex flex-wrap gap-8">
               {[
-                { value: "$50K+", label: "Business Capital Access" },
-                { value: "4", label: "Core Service Areas" },
-                { value: "100%", label: "Community Focused" },
+                { value: "3", label: "Bureaus in Every Audit" },
+                { value: "8+", label: "Life Insurance Carriers" },
+                { value: "AL & TN", label: "Licensed Life Agent" },
               ].map((stat) => (
                 <div key={stat.label} className="flex flex-col">
                   <span
@@ -198,7 +198,7 @@ export default function HeroSection() {
               {/* Main image */}
               <img
                 src={HERO_IMAGE}
-                alt="Sydnie McDonald — Founder & CEO of McDonald Wealth Management"
+                alt="Sydnie McDonald — Founder of McDonald Wealth Management"
                 className="relative rounded-2xl object-cover shadow-2xl"
                 style={{
                   width: "clamp(300px, 45vw, 520px)",
@@ -218,7 +218,7 @@ export default function HeroSection() {
                   className="text-xs tracking-wider uppercase font-semibold mb-0.5"
                   style={{ color: "oklch(0.72 0.10 355)", fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  Founder & CEO
+                  Founder · Licensed Life Agent
                 </p>
                 <p
                   className="font-bold text-sm"

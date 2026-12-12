@@ -11,7 +11,7 @@ const faqs = [
   {
     question: "What's the difference between saving and investing?",
     answer:
-      "Saving is putting money to the side in a high-yield savings account (typically 4% return) where your money grows passively through interest. Investing, on the other hand, is active—you're watching the stock market, trading, purchasing property, or leveraging assets to accumulate wealth faster. Investing requires more engagement but offers larger potential returns.",
+      "Saving is putting money to the side in a savings account (rates change, so compare before you open one) where your money grows passively through interest. Investing, on the other hand, is active—you're watching the stock market, trading, purchasing property, or leveraging assets to accumulate wealth faster. Investing requires more engagement but offers larger potential returns.",
     category: "Wealth Building",
   },
   {
@@ -139,7 +139,7 @@ export default function FAQSection() {
             Still have questions? Let's talk about your specific situation.
           </p>
           <button
-            onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
+            onClick={() => window.open("https://calendar.app.google/1iptUSuEWMWnQQ9z7", "_blank")}
             className="px-8 py-3 rounded-full font-semibold text-sm tracking-wider uppercase transition-all duration-300 hover:scale-105"
             style={{
               background: "oklch(0.72 0.10 355)",
@@ -147,7 +147,7 @@ export default function FAQSection() {
               fontFamily: "'Nunito Sans', sans-serif",
             }}
           >
-            Schedule a Free Consultation
+            Book a Call
           </button>
         </div>
       </div>

@@ -23,7 +23,7 @@ export default function AboutSydnie() {
             >
               <img
                 src={HEADSHOT}
-                alt="Sydnie McDonald, Founder & CEO"
+                alt="Sydnie McDonald, Founder"
                 className="w-full h-auto rounded-2xl"
               />
             </div>
@@ -83,10 +83,10 @@ export default function AboutSydnie() {
               </p>
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  "Credit Repair Specialist",
-                  "Financial Coach Certified",
-                  "Business Consultant",
-                  "Life Insurance Licensed",
+                  "Licensed Life & Health Agent · AL & TN",
+                  "Independent · 8+ Carriers",
+                  "Credit Restoration",
+                  "Business & Personal Funding",
                 ].map((credential) => (
                   <div
                     key={credential}
