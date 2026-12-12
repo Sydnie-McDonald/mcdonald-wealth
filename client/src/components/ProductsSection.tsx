@@ -7,7 +7,12 @@
 import { useEffect, useRef } from "react";
 import { Download, FileText, BarChart2, CheckSquare, ArrowRight } from "lucide-react";
 
-const PRODUCTS_IMAGE = import.meta.env.BASE_URL + "media/approval-kit.jpg";
+const covers = [
+  { src: "covers/free-credit-audit.jpg", alt: "Free Credit Audit", href: "https://audit.mcdonaldwealth.org" },
+  { src: "covers/approval-kit.jpg", alt: "The Approval Kit", href: "https://stan.store/Sydbuildswealth/p/the-approval-kit" },
+  { src: "covers/funding-ready-kit.jpg", alt: "The Funding-Ready Kit", href: "https://stan.store/Sydbuildswealth/p/the-fundingready-kit" },
+  { src: "covers/diy-credit-toolkit.jpg", alt: "DIY Credit Toolkit", href: "https://stan.store/Sydbuildswealth/p/diy-credit-toolkit" },
+];
 
 const products = [
   {
@@ -65,34 +70,23 @@ export default function ProductsSection() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left: Image */}
           <div className="prod-item" style={{ opacity: 0, transform: "translateY(20px)", transition: "all 0.7s ease" }}>
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <img
-                src={PRODUCTS_IMAGE}
-                alt="The Approval Kit cover"
-                className="w-full object-cover object-top"
-                style={{ height: "480px" }}
-              />
-              {/* Overlay badge */}
-              <div
-                className="absolute top-6 left-6 px-4 py-2 rounded-xl"
-                style={{
-                  background: "oklch(0.28 0.12 305)",
-                  border: "1px solid oklch(0.78 0.10 75 / 0.4)",
-                }}
-              >
-                <p
-                  className="text-xs tracking-wider uppercase font-semibold"
-                  style={{ color: "oklch(0.78 0.10 75)", fontFamily: "'Nunito Sans', sans-serif" }}
+            <div className="grid grid-cols-2 gap-4">
+              {covers.map((c) => (
+                <a
+                  key={c.src}
+                  href={c.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-2xl overflow-hidden shadow-xl transition-transform duration-300 hover:-translate-y-1"
                 >
-                  DIY Wealth Tools
-                </p>
-                <p
-                  className="text-lg font-bold"
-                  style={{ color: "oklch(0.97 0.02 85)", fontFamily: "'Playfair Display', serif" }}
-                >
-                  Digital Products
-                </p>
-              </div>
+                  <img
+                    src={import.meta.env.BASE_URL + c.src}
+                    alt={c.alt + " cover"}
+                    loading="lazy"
+                    className="w-full h-auto block"
+                  />
+                </a>
+              ))}
             </div>
           </div>
 

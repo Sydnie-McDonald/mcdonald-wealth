@@ -5,7 +5,7 @@
  * Warm, authentic tone with cream/plum color scheme
  */
 
-const HEADSHOT = import.meta.env.BASE_URL + "media/sydnie-and-the-girls.jpg";
+const HEADSHOT = import.meta.env.BASE_URL + "media/sydnie-and-the-girls.mp4";
 
 export default function AboutSydnie() {
   return (
@@ -21,10 +21,16 @@ export default function AboutSydnie() {
                 padding: "4px",
               }}
             >
-              <img
+              <video
                 src={HEADSHOT}
-                alt="Sydnie McDonald with her daughters"
-                className="w-full h-auto rounded-2xl"
+                poster={import.meta.env.BASE_URL + "media/girls-poster.jpg"}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="Sydnie McDonald with her daughters at Railroad Park"
+                className="w-full h-auto rounded-2xl block"
               />
             </div>
           </div>

@@ -9,7 +9,7 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
-const HERO_IMAGE = "/assets/sydnie.jpeg";
+const HERO_IMAGE = import.meta.env.BASE_URL + "media/market-banner.jpg";
 
 export default function HeroSection() {
   const textRef = useRef<HTMLDivElement>(null);
@@ -198,12 +198,12 @@ export default function HeroSection() {
               {/* Main image */}
               <img
                 src={HERO_IMAGE}
-                alt="Sydnie McDonald — Founder of McDonald Wealth Management"
+                alt="Sydnie McDonald next to her McDonald Wealth Management banner at a community market"
                 className="relative rounded-2xl object-cover shadow-2xl"
                 style={{
                   width: "clamp(300px, 45vw, 520px)",
                   height: "clamp(360px, 55vw, 620px)",
-                  objectPosition: "top center",
+                  objectPosition: "center",
                 }}
               />
               {/* Floating badge */}
