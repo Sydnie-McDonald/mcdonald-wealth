@@ -7,7 +7,7 @@
 
 import { useEffect, useRef } from "react";
 
-const COMMUNITY_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/community-wealth-46JHQuU8SVCYB8AddgP8BE.webp";
+const COMMUNITY_IMAGE = import.meta.env.BASE_URL + "media/whiteboard-big-5.jpg";
 
 const values = [
   {
@@ -144,8 +144,8 @@ export default function MissionSection() {
             >
               <img
                 src={COMMUNITY_IMAGE}
-                alt="Financial education workshop in the community"
-                className="w-full h-72 object-cover"
+                alt="Sydnie McDonald teaching the Big 5 accounts at a whiteboard"
+                className="w-full h-96 object-cover object-top"
               />
               <div
                 className="absolute inset-0"
@@ -156,7 +156,7 @@ export default function MissionSection() {
                   className="text-white text-sm font-semibold tracking-wide"
                   style={{ fontFamily: "'Nunito Sans', sans-serif" }}
                 >
-                  Financial Literacy 101 — Community Workshop
+                  The Big 5 accounts, taught at the whiteboard
                 </p>
               </div>
             </div>

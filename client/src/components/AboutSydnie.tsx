@@ -5,7 +5,7 @@
  * Warm, authentic tone with cream/plum color scheme
  */
 
-const HEADSHOT = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/BlueSuitHeadshotAI-2eHRgLXHCvCfTgvvJFRhNP.webp";
+const HEADSHOT = import.meta.env.BASE_URL + "media/sydnie-and-the-girls.jpg";
 
 export default function AboutSydnie() {
   return (
@@ -23,7 +23,7 @@ export default function AboutSydnie() {
             >
               <img
                 src={HEADSHOT}
-                alt="Sydnie McDonald, Founder"
+                alt="Sydnie McDonald with her daughters"
                 className="w-full h-auto rounded-2xl"
               />
             </div>

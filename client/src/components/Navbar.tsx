@@ -8,7 +8,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
-const LOGO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/McDonaldConsultingLogo_f4d1c52e.png";
+const LOGO_URL = import.meta.env.BASE_URL + "media/logo.png";
 
 const navLinks = [
   { label: "Home", href: "#home" },

@@ -4,9 +4,9 @@
  * Includes: Logo, nav links, life insurance link, copyright
  */
 
-import { Shield, ExternalLink, Instagram, Facebook } from "lucide-react";
+import { Shield, ExternalLink, Instagram, Facebook, Youtube, Twitch, Music2, Users } from "lucide-react";
 
-const LOGO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/McDonaldConsultingLogo_f4d1c52e.png";
+const LOGO_URL = import.meta.env.BASE_URL + "media/logo.png";
 const LIFE_INSURANCE_URL = "https://life.mcdonaldwealth.org";
 
 const navSections = [
@@ -30,6 +30,15 @@ const navSections = [
       { label: "Contact Us", href: "#contact" },
     ],
   },
+];
+
+const socials = [
+  { label: "Instagram", href: "https://www.instagram.com/sydbuildswealth", Icon: Instagram },
+  { label: "Facebook", href: "https://www.facebook.com/share/14vZQ2vY7oB/", Icon: Facebook },
+  { label: "TikTok", href: "https://www.tiktok.com/@sydbuildswealth", Icon: Music2 },
+  { label: "YouTube", href: "https://www.youtube.com/@Sydbuildswealth", Icon: Youtube },
+  { label: "Twitch", href: "https://www.twitch.tv/sydbuildswealth", Icon: Twitch },
+  { label: "Skool community", href: "https://www.skool.com/mcdonald-wealth-family-6293/about", Icon: Users },
 ];
 
 export default function Footer() {
@@ -113,25 +122,21 @@ export default function Footer() {
                 and generational wealth building.
               </p>
               {/* Social */}
-              <div className="flex gap-3">
-                <a
-                  href="https://www.instagram.com/sydbuildswealth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
-                >
-                  <Instagram size={16} style={{ color: "oklch(0.72 0.10 355)" }} />
-                </a>
-                <a
-                  href="https://www.facebook.com/share/14vZQ2vY7oB/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
-                >
-                  <Facebook size={16} style={{ color: "oklch(0.72 0.10 355)" }} />
-                </a>
+              <div className="flex flex-wrap gap-3">
+                {socials.map(({ label, href, Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    title={label}
+                    className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
+                    style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
+                  >
+                    <Icon size={16} style={{ color: "oklch(0.72 0.10 355)" }} />
+                  </a>
+                ))}
               </div>
             </div>
 

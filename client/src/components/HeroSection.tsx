@@ -9,7 +9,7 @@
 import { useEffect, useRef } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
-const HERO_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/BlueSuitHeadshotAI_30db3838.JPG";
+const HERO_IMAGE = "/assets/sydnie.jpeg";
 
 export default function HeroSection() {
   const textRef = useRef<HTMLDivElement>(null);

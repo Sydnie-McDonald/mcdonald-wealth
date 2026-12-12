@@ -5,7 +5,7 @@
  * Powerful impact statistics
  */
 
-const MISSION_BG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/mission-bg-FDc7LNmMzoCihuczR5RWTn.webp";
+const MISSION_BG = "";
 
 const stats = [
   {
@@ -40,7 +40,7 @@ export default function StatsSection() {
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${MISSION_BG})` }}
+        style={{ backgroundImage: MISSION_BG ? `url(${MISSION_BG})` : "radial-gradient(circle at 20% 30%, oklch(0.72 0.10 355 / 0.5) 0%, transparent 45%)" }}
       />
       {/* Dark overlay */}
       <div

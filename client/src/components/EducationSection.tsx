@@ -127,6 +127,23 @@ export default function EducationSection() {
             >
               Explore Programs
             </button>
+            <a
+              href="https://www.skool.com/mcdonald-wealth-family-6293/about"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="edu-item inline-block mt-3 sm:mt-0 sm:ml-3 px-6 py-3 rounded-full font-semibold text-sm tracking-wider uppercase border-2 transition-all duration-300"
+              style={{
+                borderColor: "oklch(0.28 0.12 305)",
+                color: "oklch(0.28 0.12 305)",
+                fontFamily: "'Nunito Sans', sans-serif",
+                textDecoration: "none",
+                opacity: 0,
+                transform: "translateY(20px)",
+                transition: "all 0.7s ease 0.35s",
+              }}
+            >
+              Join the Community
+            </a>
           </div>
         </div>
 

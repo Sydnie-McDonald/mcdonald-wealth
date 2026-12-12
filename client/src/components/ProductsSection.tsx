@@ -7,7 +7,7 @@
 import { useEffect, useRef } from "react";
 import { Download, FileText, BarChart2, CheckSquare, ArrowRight } from "lucide-react";
 
-const PRODUCTS_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663509573661/RCrYNx95fMHLXfbShrnJeB/digital-products-hGAhw6eBqREnyPaoQqwQ5n.webp";
+const PRODUCTS_IMAGE = import.meta.env.BASE_URL + "media/approval-kit.jpg";
 
 const products = [
   {
@@ -68,8 +68,8 @@ export default function ProductsSection() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
                 src={PRODUCTS_IMAGE}
-                alt="McDonald Wealth Management Digital Products"
-                className="w-full object-cover"
+                alt="The Approval Kit cover"
+                className="w-full object-cover object-top"
                 style={{ height: "480px" }}
               />
               {/* Overlay badge */}

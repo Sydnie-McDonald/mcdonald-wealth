@@ -5,7 +5,7 @@
  */
 
 import { useState } from "react";
-import { Send, Shield, Phone, Mail, Instagram, Facebook, ExternalLink } from "lucide-react";
+import { Send, Shield, Phone, Mail, Instagram, Facebook, ExternalLink, Youtube, Twitch, Music2, Users } from "lucide-react";
 import { toast } from "sonner";
 
 const LIFE_INSURANCE_URL = "https://life.mcdonaldwealth.org";
@@ -17,6 +17,15 @@ const services = [
   "DIY Kits",
   "1:1 Financial Solutions Program",
   "Other",
+];
+
+const socials = [
+  { label: "Instagram", href: "https://www.instagram.com/sydbuildswealth", Icon: Instagram },
+  { label: "Facebook", href: "https://www.facebook.com/share/14vZQ2vY7oB/", Icon: Facebook },
+  { label: "TikTok", href: "https://www.tiktok.com/@sydbuildswealth", Icon: Music2 },
+  { label: "YouTube", href: "https://www.youtube.com/@Sydbuildswealth", Icon: Youtube },
+  { label: "Twitch", href: "https://www.twitch.tv/sydbuildswealth", Icon: Twitch },
+  { label: "Skool community", href: "https://www.skool.com/mcdonald-wealth-family-6293/about", Icon: Users },
 ];
 
 export default function ContactSection() {
@@ -205,25 +214,21 @@ export default function ContactSection() {
               >
                 Follow Our Journey
               </h3>
-              <div className="flex gap-3">
-                <a
-                  href="https://www.instagram.com/sydbuildswealth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
-                >
-                  <Instagram size={18} style={{ color: "oklch(0.72 0.10 355)" }} />
-                </a>
-                <a
-                  href="https://www.facebook.com/share/14vZQ2vY7oB/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
-                >
-                  <Facebook size={18} style={{ color: "oklch(0.72 0.10 355)" }} />
-                </a>
+              <div className="flex flex-wrap gap-3">
+                {socials.map(({ label, href, Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    title={label}
+                    className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 hover:scale-110"
+                    style={{ background: "oklch(0.72 0.10 355 / 0.2)" }}
+                  >
+                    <Icon size={18} style={{ color: "oklch(0.72 0.10 355)" }} />
+                  </a>
+                ))}
               </div>
               <p
                 className="text-xs mt-3"
